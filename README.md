@@ -1,4 +1,4 @@
-# TRACTORS
+# A very familiar story
 
 A craftsman shows an industrialist his design. The industrialist drops it at his feet. Later, the design drives into the same courtyard.
 
